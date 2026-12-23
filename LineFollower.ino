@@ -60,7 +60,7 @@ void loop() {
     // Siyah çizgi en solda
     setMotorSpeeds(0, 255); // Sol dur (0), sağ tam hız (255)
   } else {
-    // Hiçbir sensör algılamıyorsa
+    // Çizgi görülmüyorsa ya da tanımsız bir desen varsa (ör. 1111, 0111)
     stopMotors(); // Her iki motoru durdur
   }
 
